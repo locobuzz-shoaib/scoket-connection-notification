@@ -1,0 +1,24 @@
+[project]
+name = "websocket-kafka-backend"
+version = "0.1.0"
+description = "FastAPI WebSocket service with Kafka integration"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi==0.122.0",
+    "uvicorn[standard]==0.38.0",
+    "websockets==15.0.1",
+    "confluent-kafka==2.12.2",
+    "python-dotenv==1.0.0",
+    "pydantic==2.10.5",
+    "pydantic-settings==2.7.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
